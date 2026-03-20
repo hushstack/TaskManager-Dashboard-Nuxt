@@ -1,0 +1,5 @@
+{
+  "name": "ProManager Dashboard",
+  "description": "Enterprise-grade design project management dashboard built with Nuxt 3, Pinia, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
